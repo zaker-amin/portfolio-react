@@ -6,7 +6,7 @@ import project6 from "../assets/projects/project-6.jpg"
 import project7 from "../assets/projects/confusion_matrix.png"
 import project9 from "../assets/projects/project-9.jpg"
 
-export const HERO_CONTENT = `Hi! I’m Zaker, a full-stack software engineer in İstanbul. At Mayrix I work on Givergy.com, a fundraising platform for charities, building backend services in Java and front ends in Next.js. I’m also doing a Master’s in Computer Engineering at Yıldız Technical University, researching domain adaptation for deep learning models.`
+export const HERO_CONTENT = `Hi! I’m Zaker, a full-stack software engineer in İstanbul. I make complex systems clear, then build them. At Mayrix I work on Givergy.com, a fundraising platform for charities in five countries: I built its identity service, contributed to its payments, and now lead the rebuild of its legacy back office in Java and Next.js, with AI agents held to a written spec. I’m also doing a Master’s in Computer Engineering at Yıldız Technical University, researching domain adaptation for deep learning models.`
 
 export const ABOUT_TEXT = `I graduated from Ankara University in Computer Engineering with a 3.83 GPA. I work across backend and front end: Java (Dropwizard), PostgreSQL and Redis on the server, Next.js, React and TypeScript in the browser, and Docker and Kubernetes for deployment. My research is in deep learning for computer vision.`
 
